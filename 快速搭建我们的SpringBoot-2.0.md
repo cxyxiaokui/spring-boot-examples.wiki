@@ -37,7 +37,7 @@
 
 记得第一次学习的时候访问https://start.spring.io/ 是如下图所示的样子
 
-![1553697646086](https://img-blog.csdnimg.cn/20181031190427593.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2xqazEyNnd5,size_16,color_FFFFFF,t_70)
+![1553697646086](https://img-blog.csdnimg.cn/20190327231807460.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly96aHVvcWlhbm1pbmd5dWUuYmxvZy5jc2RuLm5ldA==,size_16,color_FFFFFF,t_70)
 
 当时最新的版本是 2.1.0.RELEASE 如今仅仅几个月的时间https://start.spring.io/ 就是如下图的模样了
 
