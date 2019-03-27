@@ -6,7 +6,7 @@
 
 1 Spring Tool Suite (STS)
 
-这个工具是Spring官方提供的插件 我们可以去官网进行下载。具体操作方式请 访问我之前写的一篇博客进行查看[Spring Tool Suite（STS））快速搭建SpringBoot](https://blog.csdn.net/ljk126wy/article/details/83587631
+这个工具是Spring官方提供的插件 我们可以去官网进行下载。具体操作方式请 访问我之前写的一篇博客进行查看[Spring Tool Suite（STS））快速搭建SpringBoot](https://blog.csdn.net/ljk126wy/article/details/83587631)
 
 2 IntellJ IDEA
 
