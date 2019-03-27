@@ -26,7 +26,7 @@
 
 如下图所示我们选择用maven 方式创建 语言选择java 输入我们的maven坐标和项目描述。
 
-![1553698113578](https://img-blog.csdnimg.cn/20190327231301598.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly96aHVvcWlhbm1pbmd5dWUuYmxvZy5jc2RuLm5ldA==,size_16,color_FFFFFF,t_70)
+![1553698113578](https://img-blog.csdnimg.cn/20190328002420700.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly96aHVvcWlhbm1pbmd5dWUuYmxvZy5jc2RuLm5ldA==,size_16,color_FFFFFF,t_70)
 
 选择maven 项目为jar包 方式 通过根据你本地的java 版本选择 我本地的java版本是 JDK 1.8
 
