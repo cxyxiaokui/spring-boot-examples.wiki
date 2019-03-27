@@ -2,8 +2,6 @@
 
 最近在学习SpringBoot 2.0 学习的同时将自己的一些学习代码放入到github上，方便自己知识回顾的同时，又可以与大家一起分享我的代码共同学习。每个示例程序都保存在各自的分支中。在克隆项目后通过切换分支查阅每个示例程序的代码（前提是你本地已经安装了git）
 
-(https://github.com/zhuoqianmingyue/springbootexamples/tree/lesson1_quickstart) 
-
 ## SpringBoot 2.0 简单介绍
 
 关于SpringBoot 我这里简单说明一下：
