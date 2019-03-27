@@ -20,7 +20,7 @@
 
 当时最新的版本是 2.1.0.RELEASE 如今仅仅几个月的时间https://start.spring.io/ 就是如下图的模样了
 
-![1553697771664](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\1553697771664.png)
+![1553697771664](https://img-blog.csdnimg.cn/20190327235013950.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly96aHVvcWlhbm1pbmd5dWUuYmxvZy5jc2RuLm5ldA==,size_16,color_FFFFFF,t_70)
 
 新的样式比以前更好看 更简单啦。说了这么多开始介绍如何使用创建我们的SpringBoot 代码。
 
