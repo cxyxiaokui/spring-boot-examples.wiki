@@ -40,7 +40,7 @@
 
 当时最新的版本是 2.1.0.RELEASE 如今仅仅几个月的时间https://start.spring.io/ 就是如下图的模样了
 
-![图片](https://uploader.shimo.im/f/z0lJXBhOB3waDqNS.png!thumbnail)
+![图片](https://raw.githubusercontent.com/zhuoqianmingyue/springbootexamples/lesson1_quickstart/new.png)
 
 新的样式比以前更好看 更简单啦。说了这么多开始介绍如何使用创建我们的SpringBoot 代码。
 
