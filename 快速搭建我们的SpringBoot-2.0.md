@@ -68,13 +68,14 @@
 
 ![图片](https://uploader.shimo.im/f/WJ6jEnNS7msAxdvX!thumbnail)
 
-在 /[src](https://github.com/zhuoqianmingyue/springbootexamples/tree/lesson1_quickstart/src)/[main](https://github.com/zhuoqianmingyue/springbootexamples/tree/lesson1_quickstart/src/main)/[resources](https://github.com/zhuoqianmingyue/springbootexamples/tree/lesson1_quickstart/src/main/resources)/ 目录下的**application.properties**配置文件中添加如下信息：
+在 /src/main/resources/ 目录下的**application.properties**配置文件中添加如下信息：
 
 ```
 server.port=8080
 server.servlet.context-path=/sbe
 
 ```
+server.port 配置我们项目访问的端口号，server.servlet.context-path 配置访问的项目名称
 在 \src\main\resources\static 目录下添加 hello.html 内容如下：
 ```
 
