@@ -4,21 +4,6 @@
 
 快速搭建SpringBoot2.0 示例程序对应的分支是： [lesson1_quickstart](https://github.com/zhuoqianmingyue/springbootexamples/tree/lesson1_quickstart) 
 
-## SpringBoot 2.0 简单介绍
-
-关于SpringBoot 我这里简单说明一下：
-
-
-
-1. SpringBoot不是对Spring功能上的增强，而是提供了一种快速使用Spring的方式。
-2. 开箱即用，无需XML配置，没有代码生成。同时也可以修改默认值来满足特定的需求。
-3. 提供了一些大型项目中常见的非功能性特性，如嵌入式服务器、安全，健康检测、外部配置、支持热启动等。
-4. 为SpringCloud 搭建微服务提供啦基础。
-
-## 学习SpringBoot2.0 基础环境配置
-
-在搭建前首先要确保一下你本地是否配置了 JDK 和maven 的基础环境。SpringBoot 2.0 Maven 必须是3.2及以上版本，JDK必须是1.8 或更高。关于如何配置JDK 和Maven 到你的本地环境这里就不过多阐述啦。
-
 ## 三种方式快速搭建我们的SprignBoot2.0 项目
 
 搭建SpringBoot 可以根据我们个人的习惯使用的IDEA 来进行SpringBoot 项目的快速搭建。这里我通过三种方式来介绍如何快速搭建我们的SpringBoot项目
