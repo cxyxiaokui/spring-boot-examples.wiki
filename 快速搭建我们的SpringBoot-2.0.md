@@ -84,6 +84,6 @@ Hello spring boot!
 
 ![图片](https://uploader.shimo.im/f/xgRHEKsyOko1w5rD.png!thumbnail)
 
-打开游览器 输入 http://localhost:8080/sbe/hello.html如下图所示进行测试 是否启动成功！
+打开游览器 输入 http://localhost:8080/sbe/hello.html 如下图所示进行测试 是否启动成功！
 
 ![图片](https://uploader.shimo.im/f/iBex43QaufYl4cHH.png!thumbnail)
