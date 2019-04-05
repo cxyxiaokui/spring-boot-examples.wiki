@@ -43,7 +43,7 @@
 
 ![图片](https://uploader.shimo.im/f/6sUCVtl2SYsTlarj!thumbnail)
 
-![图片](https://uploader.shimo.im/f/WqwVWvTrcT4dvqVM!thumbnail)
+![图片](https://raw.githubusercontent.com/zhuoqianmingyue/springbootexamples/lesson1_quickstart/new2.png)
 
 点击如下图所示 Generate Project  按钮 就会生成一个空的SpringBoot 项目的代码。
 
