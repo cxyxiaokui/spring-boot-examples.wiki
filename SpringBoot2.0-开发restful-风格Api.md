@@ -1,3 +1,10 @@
+## 查看示例程序说明
+最近在学习SpringBoot 2.0 学习的同时将自己的一些学习代码放入到github上，方便自己知识回顾的同时，又可以与大家一起分享我的代码共同学习。每个示例程序都保存在各自的分支中。在克隆项目后通过切换分支查阅每个示例程序的代码（前提是你本地已经安装了git）
+
+快速搭建SpringBoot2.0 示例程序对应的分支是： [lesson2_restful_api](https://github.com/zhuoqianmingyue/springbootexamples/tree/lesson2_restful_api) 或者在master分支上直接查看
+[master lesson2_restful_api](https://github.com/zhuoqianmingyue/springbootexamples/tree/master/lesson2_restful_api)
+
+
 ## SpringBoot 实现RestFul 相关注解的介绍
 
 如果说你会使用SpringMVC 那么下面的内容你阅读将会很轻松，我这里通过搭建一个用户管理 接口API 让你快速学会如何创建restful 风格的API 。我们没有对接数据库相关数据在代码中都是写死的。示例程序SpringBoot版本是**2.1.0.RELEASE** 对应SpringMVC版本是 **5.1.2RELEASE** 。
