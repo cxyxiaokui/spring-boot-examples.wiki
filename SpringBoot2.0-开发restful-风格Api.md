@@ -13,6 +13,8 @@
 
 1 在我们接口Controller上声明 **@RestController()** 表明该类 RestFul 风格的Controller。
 
+**在对应的方法上声明如下标签：**
+
 2 **@GetMapping()** 用于生命在 Get方式访问的接口 该方式主要用于数据查询。
 
 3 **@PostMapping()** 用于声明在 Post方式访问的接口 该方式主要用于数据新增。
