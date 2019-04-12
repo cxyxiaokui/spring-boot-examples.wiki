@@ -25,10 +25,12 @@ public @interface Addr {
     Class<? extends Payload>[] payload() default { };
 }
 ```
-**@Target **是注解的元注解 表示修饰的范围 @Target({ ElementType.FIELD}) 表示修饰的是成员变量
-**@Retention **是注解的元注解 表示注解被保留的时间长短  @Retention(RetentionPolicy.RUNTIME) 表示在运行时有效
-**@Constraint：** Hibernate Validator 定义元注解 指定处理校验规则的类
-**String message()：**必须有的注解属性字段，该字段是用来定义不符合规则错误信息提示用的。
+ - **@Target** 是注解的元注解 表示修饰的范围 @Target({ ElementType.FIELD}) 表示修饰的是成员变量
+ - **@Retention**  是注解的元注解 表示注解被保留的时间长短
+ - **@Retention(RetentionPolicy.RUNTIME)** 表示在运行时有效
+ - **@Constraint：** Hibernate Validator 定义元注解 指定处理校验规则的类
+ - **String message()：** 必须有的注解属性字段，该字段是用来定义不符合规则错误信息提示用的。
+
 下面2行代码是自定义规则注解必须要添加的代码：
 ```java
 Class<?>[] groups() default { };
