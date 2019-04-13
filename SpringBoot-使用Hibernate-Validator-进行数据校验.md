@@ -66,6 +66,7 @@ public class User {
 后台日志输出如下： 
 ![图片](https://img-blog.csdnimg.cn/20190115171036131.png)
 # 2  Hibernate Validator详细介绍
+Hibernate Validator 是 实现JSR349的校验框架，他默认提供已经定义好的校验注解，我们经常使用的大致如下：
  - **@NotNull:** 校验字段是否为空
  - **@NotEmpty：** 校验数组集合map是否为空并且元素大于0
  - **@Max(value=)：** 限定指端的最大值
