@@ -39,7 +39,7 @@ Class<? extends Payload>[] payload() default { };
 ### 2 在自定义逻辑处理类中定义校验规则逻辑
 
  1. **自定义逻辑处理类** 需要实现 **ConstraintValidator接口**
- 2.  重写 **ConstraintValidator接口** 的**isValid **方法来完成校验规则的处理。
+ 2.  重写 **ConstraintValidator接口** 的 **isValid** 方法来完成校验规则的处理。
 
 具体代码如下：
 ```java
@@ -82,7 +82,7 @@ public class User {
 具体操作步骤如下：
 
  1. 通过@Constraint元注解的validatedBy 属性指定我们 **自定义逻辑处理内部类** Class对象（这个类在自定义注解中）
- 2. **自定义逻辑处理内部类** 通过实现ConstraintValidato 接口重写initialize方法来获取到自定义注解中的值。
+ 2. **自定义逻辑处理内部类** 通过实现ConstraintValidator 接口重写initialize方法来获取到自定义注解中的值。
  3. 在 **自定义逻辑处理内部类** 重写 isValid 方法完成校验逻辑处理。
 
 具体代码如下：
