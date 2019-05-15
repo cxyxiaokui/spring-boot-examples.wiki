@@ -3,8 +3,8 @@
 
 Springboot2.0整合JWT简单示例 示例程序对应的分支是： 
 
-[[lesson7_jwt](https://github.com/zhuoqianmingyue/springbootexamples/tree/master/lesson7_jwt)](https://github.com/zhuoqianmingyue/springbootexamples/tree/lesson7_jwt/))  
-或者在master分支上直接查看 [master [lesson7_jwt](https://github.com/zhuoqianmingyue/springbootexamples/tree/master/lesson7_jwt)]
+[lesson7_jwt](https://github.com/zhuoqianmingyue/springbootexamples/tree/master/lesson7_jwt)
+或者在master分支上直接查看 [master lesson7_jwt](https://github.com/zhuoqianmingyue/springbootexamples/tree/master/lesson7_jwt)
 # 如何学习JWT ?
 在这里我们来探讨一下如何学习一门新的技术，我个人总结为 RSA。
 1.  R：read 去读官方文档 。
