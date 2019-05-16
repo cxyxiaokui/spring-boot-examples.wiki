@@ -155,6 +155,7 @@ public class SwaggerConfig {
 
 我们来简单介绍一下Swagger的配置类信息
 每一个api 对应一个Docket 配置 ，如果有多个api 就应该配置多个Docket 的Bean
+
 **groupName** ：接口分组的名称
 ```java
 .groupName("简单用户管理API接口文档")
@@ -164,13 +165,16 @@ public class SwaggerConfig {
 
 ![图片](https://raw.githubusercontent.com/zhuoqianmingyue/springbootexamples/master/lesson8_swagger/src/main/resources/static/1.png)
 
+
 **apiInfo:** 配置文档api的一些公共的描述信息。
 
 ![图片](https://raw.githubusercontent.com/zhuoqianmingyue/springbootexamples/master/lesson8_swagger/src/main/resources/static/2.png)
 ![图片](https://raw.githubusercontent.com/zhuoqianmingyue/springbootexamples/master/lesson8_swagger/src/main/resources/static/3.png)
 
+
 **apis** ：扫描配置路径下的api文档 basePackage 就是我们的包路径
 RequestHandlerSelectors.basePackage(String  basePackage)
+
 **paths**：配置需要显示api的路径
 我们通过PathSelectors类的4个方法来进行判断
   1. **PathSelectors.any():** 所有的api都显示
@@ -182,6 +186,7 @@ RequestHandlerSelectors.basePackage(String  basePackage)
 >？匹配一个字符
 >* 匹配0个或多个字符
 >** 匹配0个或多个目录
+
 
 application.yml 配置内容
 ```
