@@ -156,8 +156,8 @@ JWTVerifier verifier = JWT.require(algorithm)
   List<String> audience = jwt.getAudience();
   Map<String, Claim> claims = jwt.getClaims();
 ```
+参考文献：https://blog.csdn.net/achenyuan/article/details/80829401 
 		   
-
 
 
 
