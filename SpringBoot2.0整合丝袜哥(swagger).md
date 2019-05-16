@@ -312,15 +312,16 @@ public class User {
 
 **@ApiParam：** 用于声明通过request接受的参数。
 **@ApiIgnore():** 忽略的字段不显示在api文档中。
-```
+```java
 public void logon(
 @ApiParam(name="loginName",value="登录名称",required=true)
 @RequestParam String loginName,
 @ApiParam(name="password",value="密码",required=true)
 @RequestParam String password, 
 @ApiIgnore()Model model,HttpServletRequest request){
-```
 }
+```
+
 
 
 参考文献：[https://yq.aliyun.com/articles/181435](https://yq.aliyun.com/articles/181435)
