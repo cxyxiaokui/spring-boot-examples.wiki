@@ -183,8 +183,11 @@ RequestHandlerSelectors.basePackage(String  basePackage)
   4. **PathSelectors.ant(String antPattern):** 按照Spring的AntPathMatcher提供的match方法进行匹配 例如：PathSelectors.ant("/user/**")
 
 >AntPathMatcher.match(String pattern, String path) 可以做URLs匹配，规则如下
+>
 >？匹配一个字符
->* 匹配0个或多个字符
+>
+>*匹配0个或多个字符
+>
 >** 匹配0个或多个目录
 
 
