@@ -108,8 +108,9 @@ HMACSHA256(
 ```java
 Map<String, Object> map = new HashMap<String, Object>();
 map.put("alg", "HS256");
-```
 map.put("typ", "JWT");
+```
+
 
 构建密钥信息
 ```java
@@ -130,9 +131,8 @@ String token = JWT.create()
 		        .withIssuedAt(nowDate) //生成签名的时间
 		        .withExpiresAt(expireDate)//签名过期的时间
 		        /*签名 Signature */
+                        .sign(algorithm);
 ```
-		        .sign(algorithm);
-
 
 ## 验证 JWT Token
 构建密钥信息
@@ -140,14 +140,10 @@ String token = JWT.create()
  Algorithm algorithm = Algorithm.HMAC256("secret");
  
 
-通过密钥信息和签名的发布者的信息生成JWTVerifier (JWT验证类)
+//通过密钥信息和签名的发布者的信息生成JWTVerifier (JWT验证类)
 JWTVerifier verifier = JWT.require(algorithm)
 		        .withIssuer("SERVICE").build();
-```
-
-
-通过JWTVerifier 的verify获取 token中的信息。
-```java
+//通过JWTVerifier 的verify获取 token中的信息。
  DecodedJWT jwt = verifier.verify(token);
 ```
 如下面代码所示就可以获取到我们之前生成token的 签名的主题，观众 和自定义的声明信息。
