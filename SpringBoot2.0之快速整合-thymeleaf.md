@@ -51,5 +51,5 @@ public class ThymeleafHelloWrodController {
 </body>
 </html>
 ```
-
+测试结果如下：
 ![图片](https://raw.githubusercontent.com/zhuoqianmingyue/springbootexamples/master/lesson5_thymeleaf/src/main/resources/static/0.png)
