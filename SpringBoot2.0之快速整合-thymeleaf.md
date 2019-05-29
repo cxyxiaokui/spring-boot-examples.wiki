@@ -13,6 +13,18 @@ Thymeleaf 和 Velocity、FreeMarker 一样都是模板引擎，SpringBoot 官�
 		    <artifactId>spring-boot-starter-thymeleaf</artifactId>
 		</dependency>
 ```
+application.properties 的相关配置
+```
+#关闭 Thymeleaf 的缓存开发过程中无需重启
+spring.thymeleaf.cache = false
+#设置thymeleaf页面的编码
+spring.thymeleaf.encoding=UTF-8
+spring.thymeleaf.mode=HTML5
+#设置thymeleaf页面的后缀
+spring.thymeleaf.suffix=.html
+#设置thymeleaf页面的存储路径
+spring.thymeleaf.prefix=classpath:/templates/
+```
 编写访问thymeleaf 页面 controller
 ```java
 @Controller
