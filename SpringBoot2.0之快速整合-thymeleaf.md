@@ -40,4 +40,4 @@ public class ThymeleafHelloWrodController {
 </html>
 ```
 
-![图片](https://uploader.shimo.im/f/fU8JQVMUAmYRtcZI.png!thumbnail)
+![图片](https://raw.githubusercontent.com/zhuoqianmingyue/springbootexamples/master/lesson5_thymeleaf/src/main/resources/static/0.png)
