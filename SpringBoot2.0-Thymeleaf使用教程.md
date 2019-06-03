@@ -1571,9 +1571,8 @@ Java代码
 		numList.add(13);
 		model.addAttribute("numList",numList);
 		return "/course/numbers";
+        }
 ```
-	}
-
 模板代码：
 ```html
 <p th:text="${#numbers.listFormatInteger(numList,3)}"></p>
@@ -1830,7 +1829,8 @@ List<String> nameList = new ArrayList<String>();
 结果页面：
 ```html
 <p>[false, true]</p>
----```
+```
+---
 Java代码
 ```java
 Set<String> nameSet = new HashSet<String>();
@@ -2290,7 +2290,7 @@ public String sets(Model model){
    set.add(3);
    set.add(4);
    model.addAttribute("set",set);
- ｝
+ }
 ```
 模板代码：
 ```html
