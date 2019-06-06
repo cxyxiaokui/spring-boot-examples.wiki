@@ -166,9 +166,9 @@ public class HelloWordWebFluxController {
 
 <br/>
 
-参考文献：
-https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html#spring-webflux
-https://blog.csdn.net/get_set/article/details/79466402
-https://github.com/JeffLi1993/springboot-learning-example
-http://hao.jobbole.com/reactive-streams/
+参考文献：<br/>
+https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html#spring-webflux <br/>
+https://blog.csdn.net/get_set/article/details/79466402 <br/>
+https://github.com/JeffLi1993/springboot-learning-example <br/>
+http://hao.jobbole.com/reactive-streams/ <br/>
 https://blog.csdn.net/get_set/article/details/79480233
