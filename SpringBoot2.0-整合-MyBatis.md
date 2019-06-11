@@ -1,8 +1,6 @@
 # 查看示例程序说明
 
-在阅读前这篇博客之前请先前往 [玩转springboot2.x整合mybatis](https://blog.csdn.net/ljk126wy/article/details/83141118)因为该教程是在[玩转springboot2.x整合mybatis](https://blog.csdn.net/ljk126wy/article/details/83141118)基础之上进行讲解的。
-
-SpringBoot2.0 通过自定义配置类整合 Druid(mybatis版)教程 在master分支上查看 [master mybaties](https://github.com/zhuoqianmingyue/springbootexamples/tree/master/lesson14_mybaties)
+SpringBoot2.0 整合 MyBatis 教程 在master分支上查看 [master mybaties](https://github.com/zhuoqianmingyue/springbootexamples/tree/master/lesson14_mybaties)
 
 # MyBaties官网 SpringBoot 使用 MyBaties 介绍
 通过MyBaties官方网址：[点击访问MyBaties官网](http://www.mybatis.org/spring-boot-starter/mybatis-spring-boot-autoconfigure/) 我们可以发现mybaties 为springboot 提供了2个版本的 Demo: 
