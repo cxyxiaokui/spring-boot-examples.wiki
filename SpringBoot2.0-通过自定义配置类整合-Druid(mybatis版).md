@@ -84,3 +84,4 @@ public class DruidConfig {
 通过访问 http:// ip:项目端口号/项目名称/druid/index.html 访问监控信息，如下图所示：
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190223220849372.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2xqazEyNnd5,size_16,color_FFFFFF,t_70)
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190223220915464.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2xqazEyNnd5,size_16,color_FFFFFF,t_70)
+参考文献：https://github.com/alibaba/druid/wiki
