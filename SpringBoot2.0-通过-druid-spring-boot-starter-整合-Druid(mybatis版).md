@@ -1,6 +1,6 @@
 # 查看示例程序说明
 
-在阅读前这篇博客之前请先前往 [玩转springboot2.x整合mybatis](https://blog.csdn.net/ljk126wy/article/details/83141118)因为该教程是在[玩转springboot2.x整合mybatis](https://blog.csdn.net/ljk126wy/article/details/83141118)基础之上进行讲解的。
+在阅读前这篇博客之前请先前往 [SpringBoot2.0-整合-MyBatis](https://blog.csdn.net/ljk126wy/article/details/83141118)因为该教程是在[SpringBoot2.0-整合-MyBatis](https://blog.csdn.net/ljk126wy/article/details/83141118)基础之上进行讲解的。
 
 SpringBoot2.0 通过 druid-spring-boot-starter 整合 Druid(mybatis版) 教程 在master分支上查看 [master mybaties](https://github.com/zhuoqianmingyue/springbootexamples/tree/master/lesson14_mybaties)
 
