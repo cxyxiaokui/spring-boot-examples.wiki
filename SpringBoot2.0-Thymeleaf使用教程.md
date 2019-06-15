@@ -196,7 +196,7 @@ public class ProductController {
 
 ### ~{...}片段表达式
 这个一般和模版布局的语法一起使用，具体使用方式请看下面模版布局的教程。
-## @{...}链接网址表达式
+### @{...}链接网址表达式
 一般和 th:href、th:src进行结合使用，用于显示Web 应用中的URL链接。通过@{...}表达式Thymeleaf 可以帮助我们拼接上web应用访问的全路径，同时我们可以通过（）进行参数的拼接
 
 **代码演示：**
@@ -227,7 +227,7 @@ public class ProductController {
 ```html
 <a href="/sbe/product/comments?prodId=2&amp;prodId2=2">查看</a>
 ```
-## 条件判断 th:if/th:unless
+### 条件判断 th:if/th:unless
 **th:if** 当条件为true则显示。
 **th:unless** 当条件为false 则显示。
 
@@ -258,7 +258,7 @@ java代码：
 ```html
 <p>unless 判断</p>
 ```
-## switch
+### switch
 **th:switch** 我们可以通过switch来完成类似的条件表达式的操作。
 **代码演示：**
 java代码：
@@ -357,7 +357,7 @@ java代码：
 * even/odd:布尔值，当前循环是否是偶数/奇数（从0开始计算）；
 * first:布尔值，当前循环是否是第一个；
 * last:布尔值，当前循环是否是最后一个
-## th:href
+### th:href
 用于声明在a 标签上的href属性的链接 该语法会和@{..} 表达式一起使用。
 
 **代码演示：**
@@ -376,7 +376,7 @@ java代码：
 ```html
 <a href="/sbe/">返回首页</a>
 ```
-## th:class
+### th:class
 用于声明在标签上class 属性信息。
 
 **代码演示：**
@@ -395,7 +395,7 @@ java代码：
 ```html
 <p class="even">even</p>
 ```
-## th:attr
+### th:attr
 用于声明html中或自定义属性信息。
 
 **代码演示：**
@@ -415,7 +415,7 @@ public String thattr(Model model){
 ```html
 <img src="/sbe/images/gtvglogo.png">
 ```
-## th:value
+### th:value
 用于声明html中value属性信息。
 
 **代码演示：**
@@ -435,7 +435,7 @@ public String thvalue(Model model){
 ```html
 <input type="text" value="ljk">
 ```
-## th:action
+### th:action
 用于声明html from标签中action属性信息。
 
 **代码演示：**
@@ -459,7 +459,7 @@ java代码：
 	</form>
 ```
 
-## th:id
+### th:id
 用于声明htm id属性信息。
 
 **代码演示：**
@@ -479,9 +479,7 @@ java代码：
 ```html
 <p id="123"></p>
 ```
-## th:inline
-JavaScript内联 操作使用的语法，具体请参考下面内联操作相关介绍
-## th:onclick
+### th:onclick
 用于声明htm 中的onclick事件。
 
 **代码演示：**
@@ -514,7 +512,7 @@ public String honclick(Model model){
 ```html
 <p onclick="showUserInfo()">点我</p>
 ```
-## th:selected
+### th:selected
 用于声明htm 中的selected属性信息。
 
 **代码演示：**
@@ -582,7 +580,7 @@ public String thstyle(Model model){
 ```html
 <p style="display:none"></p>
 ```
-## th:with
+### th:with
 用于thymeleaf 模版页面中局部变量定义的使用。
 
 **代码演示：**
