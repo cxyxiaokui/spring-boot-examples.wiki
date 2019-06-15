@@ -55,7 +55,9 @@
 
 Spring Boot Webflux 就是基于 Reactor 实现的。Spring Boot 2.0 包括一个新的 spring-webflux 模块。该模块包含对响应式 HTTP 和 WebSocket 客户端的支持，以及对 REST，HTML 和 WebSocket 交互等程序的支持。一般来说，Spring MVC 用于同步处理，Spring Webflux 用于异步处理。
 
-Spring Boot Webflux 有两种编程模型实现，一种类似 Spring MVC 注解方式，另一种是使用其功能性端点方式。注解的会在第二篇文章讲到，下面快速入门用 Spring Webflux 功能性方式实现。
+Spring Boot Webflux 有两种编程模型实现
+ 1. Spring MVC 注解方式
+ 2. 使用其功能性端点方式
 
 摘抄自：博主 [泥瓦匠BYSocket](https://www.bysocket.com) 的博客： [Spring Boot 2 快速教程：WebFlux 快速入门（二）](https://www.bysocket.com/technique/2306.html)
 另外推荐一下 [泥瓦匠BYSocket](https://www.bysocket.com) 关于SpringBoot的github项目：https://github.com/JeffLi1993/springboot-learning-example
