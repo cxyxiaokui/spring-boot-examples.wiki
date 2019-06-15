@@ -1,3 +1,12 @@
+## 目录
+- [SpringBoot 启动方式有那些？](#springboot-启动方式有那些)
+- [每种启动方式操作演示](#每种启动方式操作演示)
+   - [1 IDEA方式启动](#1-idea方式启动)
+   - [2 Eclipse 启动方式](#2-eclipse-启动方式)
+   - [3 springboot 应用的根目录下启动方式](#3-springboot-应用的根目录下启动方式)
+   - [4 通过springboot 程序jar包启动](#4-通过springboot-程序jar包启动)
+        - [指定 端口](#指定-端口)
+        - [指定配置文件进行启动](#指定配置文件进行启动)
 ## SpringBoot 启动方式有那些？
 SpringBoot 有4种方式进行启动，具体方式如下：
 
