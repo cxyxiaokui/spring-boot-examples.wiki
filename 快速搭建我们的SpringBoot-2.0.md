@@ -1,9 +1,10 @@
 ## 目录
 - [查看示例程序说明](#查看示例程序说明)
-- [三种方式快速搭建 SprignBoot2.0](#三种方式快速搭建-SprignBoot2.0)
-    - [1 Spring Tool Suite (STS)](#1-Spring-Tool-Suite)
-    - [2 IntellJ IDEA](#2-IntellJ-IDEA)
-    - [3 访问 https://start.spring.io/](#访问-https://start.spring.io/)
+- [三种方式快速搭建 SprignBoot2.0](#三种方式快速搭建-sprignboot20)
+    - [1.Spring Tool Suite](#1spring-tool-suite)
+    - [2.IntellJ IDEA](#2intellj-idea)
+    - [3.访问https://start.spring.io](#3访问-httpsstartspringio)
+
 ## 查看示例程序说明
 
 最近在学习SpringBoot 2.0 学习的同时将自己的一些学习代码放入到github上，方便自己知识回顾的同时，又可以与大家一起分享我的代码共同学习。每个示例程序都保存在各自的分支中。在克隆项目后通过切换分支查阅每个示例程序的代码（前提是你本地已经安装了git）
