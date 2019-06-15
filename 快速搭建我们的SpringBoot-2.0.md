@@ -1,8 +1,8 @@
 ## 目录
 - [查看示例程序说明](#查看示例程序说明)
-- [三种方式快速搭建 SprignBoot2.0](三种方式快速搭建-SprignBoot2.0)
+- [三种方式快速搭建 SprignBoot2.0](#三种方式快速搭建-SprignBoot2.0)
     - [1 Spring Tool Suite (STS)](#1-Spring-Tool-Suite)
-    - [2 IntellJ IDEA](2-IntellJ-IDEA)
+    - [2 IntellJ IDEA](#2-IntellJ-IDEA)
     - [3 访问 https://start.spring.io/](#访问-https://start.spring.io/)
 ## 查看示例程序说明
 
