@@ -1,8 +1,8 @@
-# 查看示例程序说明
+## 查看示例程序说明
 
 SpringBoot2.0 Thymeleaf使用教程 在master分支上查看 [master lesson5_thymeleaf](https://github.com/zhuoqianmingyue/springbootexamples/tree/master/lesson5_thymeleaf)
-# 基础语法
-## 文本标签 **th:text/th:utext**
+## 基础语法
+### 文本标签 **th:text/th:utext**
 用于文本内容的显示操作。
 1. **th:text** 进行文本替换 不会解析html
 2. **th:utext** 进行文本替换 会解析html
@@ -35,7 +35,7 @@ SpringBoot2.0 Thymeleaf使用教程 在master分支上查看 [master lesson5_thy
 ```
 游览器展示效果如下图：
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190602083411782.png)
-## 字符串拼接
+### 字符串拼接
 拼接字符串通过 +  或者 | 进行拼接
 
 代码演示：
@@ -99,7 +99,7 @@ java代码：
 ```html
 <p>false</p>
 ```
-## *{...}和 ${...}表达式
+### *{...}和 ${...}表达式
 正常情况下 *{...} 和 ${...}是一样的，但是  *{...} 一般和  **th:object**  进行一起使用来完成对象属性的简写。
 
 代码演示：
@@ -146,7 +146,7 @@ java代码：
 ```html
 <p>ljk</p><p>18</p>
 ```
-## #{...}表达式
+### #{...}表达式
 用于国际化message.properties 属性读取
 定义message.properties 配置文件
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190602084012618.png)
@@ -194,7 +194,7 @@ public class ProductController {
 访问controller的路径的效果：
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20190602083956591.png)
 
-## ~{...}片段表达式
+### ~{...}片段表达式
 这个一般和模版布局的语法一起使用，具体使用方式请看下面模版布局的教程。
 ## @{...}链接网址表达式
 一般和 th:href、th:src进行结合使用，用于显示Web 应用中的URL链接。通过@{...}表达式Thymeleaf 可以帮助我们拼接上web应用访问的全路径，同时我们可以通过（）进行参数的拼接
@@ -281,7 +281,7 @@ java代码：
 ```html
 <div><p> User is ljk</p></div>
 ```
-## for循环
+### for循环
 **th:each** 遍历集合
 
 **代码演示：**
@@ -543,7 +543,7 @@ java代码：
 </select>
 ```
 
-## th:src
+### th:src
 用于声明htm 中的img中src属性信息。
 
 **代码演示：**
@@ -562,7 +562,7 @@ public String thsrc(Model model){
 ```html
 <img title="GTVG logo" src="/sbe/images/gtvglogo.png">
 ```
-## th:style
+### th:style
 用于声明htm中的标签 css的样式信息。
 
 **代码演示：**
@@ -639,7 +639,7 @@ java代码：
 <div th:replace="::frag" th:with="onevar=${value1},twovar=${value2}">
 ```
 具体演示请参考模版布局中的介绍。
-## Elvis运算符
+### Elvis运算符
 Elvis运算可以理解成简单的判断是否为null的三元运算的简写，如果值为nullzhe显示默认值，如果不为null 则显示原有的值。
 
 **代码演示：**
@@ -676,7 +676,7 @@ public String elvis(Model model){
 ```html
 <p>Age2: <span>18</span></p>
 ```
-## 三元表达式
+### 三元表达式
 我们可以在thymeleaf 的语法中使用三元表达式 具体使用方法是在th:x 中通过 表达式？1选项：2选项。
 
 **代码演示：**
@@ -721,7 +721,7 @@ java代码：
 >lt：less than（小于）
 >le：less equal（小于等于）
 >ne：not equal（不等于）
-## No-Operation（**_**）什么都不做
+### No-Operation（**_**）什么都不做
 Elvis运算符 的一种特殊简写操作，当显示的值为null 是就什么都不做。
 
 **代码演示：**
@@ -819,8 +819,8 @@ public String noOperation(Model model){
 | th:xmlbase   | th:xmllang   | th:xmlspace   |
 
 
-# 内联
-## 如何使用内连操作
+## 内联
+### 如何使用内连操作
 我们可以通过 在父标签声明  th:inline="text" 来开启内联操作。当然如果想整个页面使用可以直接声明在body上即可。具体使用方式如下面代码所示。
 
 模版页面：
@@ -843,7 +843,7 @@ public String noOperation(Model model){
 ```
 
 >**[[...]]**对应于**th:text**，**[(...)]**对应于**th:utext**
-## 禁用内联操作
+### 禁用内联操作
 这我们可以通过在父标签或者本标签上声明th:inline="none"来禁用内联的操作，如下面代码所示：
 模版页面：
 ```html
@@ -853,7 +853,7 @@ public String noOperation(Model model){
 ```html
 <p>A double array looks like this: [[1, 2, 3], [4, 5]]!</p>
 ```
-## JavaScript内联
+### JavaScript内联
 如果我们想在JavaScript 中使用内联操作，需要在<script>标签上声明 th:inline="javascript" 然后我们就可以<script>标签中使用内联操作了。具体使用方式如下面代码所示：
 模版页面：
 ```html
@@ -867,7 +867,7 @@ public String noOperation(Model model){
     var username = "zhuoqianmingyue";
 </script>
 ```
-## CSS内联
+### CSS内联
 我们可以通过在<style>标签上声明 th:inline="css"  来开启在css中使用内联的操作，具体操作方式如下：
 
 ```html
@@ -894,8 +894,8 @@ align = 'center'
     }
 </style>
 ```
-# *模板布局*
-## 定义引用片段代码
+## *模板布局*
+### 定义引用片段代码
 SpringBoot2.0 使用模版模版布局需要先引入 thymeleaf的 thymeleaf-layout-dialect依赖
 
 ```html
@@ -967,7 +967,7 @@ public class LayOutController {
 <div th:insert="footer :: copy"></div>
 <div th:insert="~{footer :: copy}"></div>
 ```
-## 通过id属性来声明片段
+### 通过id属性来声明片段
 我们可以通过 th:fragment 来定义引用片段，但是我们也可以通过在引用片段代码上声明id属性的方式进行片段的引用，具体操作方式如下：
 
 定义引用片段代码模版页面 footer.html
@@ -1007,7 +1007,7 @@ public class LayOutController {
 </div>
 ```
 >footer :: #copy-section和~{footer :: #copy-section} 结果是一致的。
-## th:insert和th:replace（和th:include）之间的区别
+### th:insert和th:replace（和th:include）之间的区别
 * **th:insert** 是最简单的：他会将**使用th:insert的标签** 和**引用片段**的内容都显示出来
 * **th:replace** 插入引用片段的标签和内容
 * **th:include**类似于**th:insert**，只插入此片段的*内容*。
@@ -1078,7 +1078,7 @@ th:include结果：
   © 2011 The Good Thymes Virtual Grocery
 </div>
 ```
-## 带参数的引用片段
+### 带参数的引用片段
 定义引用片段代码模版页面 footer.html
 ```html
 <!DOCTYPE html>
@@ -1118,7 +1118,7 @@ th:include结果：
 
  th:insert="footer ::frag (onevar='a',twovar='b')" 和th:insert="footer :: frag('a','b')效果是相等的。还有另一种写法就是使用th:with 
 th:insert="::frag" th:with="onevar='a',twovar='b'"
-## 删除模版片段
+### 删除模版片段
 我们为了方便通过直接查看下面的页面 productList.html （主要是为了作为原型页面进行查看）我们需要添加一些模拟数据。
 ```html
 <table>
@@ -1220,7 +1220,7 @@ thymeleaf 为我们提供了 th:remove 帮助我们解决这个问题：
 * **none**： 没做什么。此值对于动态评估很有用。
 >当我们知道没有属性的含义后我们可以通过在 <tbody th:remove="all-but-first"> 声明一次即可，无需在通过定义多个 th:remove="all"
 
-# 预定义的工具对象
+## 预定义的工具对象
 ### #dates
 处理日期数据 生成，转换，获取日期的具体天数 年数。
 
