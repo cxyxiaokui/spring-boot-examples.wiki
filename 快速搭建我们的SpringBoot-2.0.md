@@ -1,23 +1,29 @@
+## 目录
+- [查看示例程序说明](#查看示例程序说明)
+- [三种方式快速搭建 SprignBoot2.0](#三种方式快速搭建SprignBoot2.0)
+    - [1 Spring Tool Suite (STS)](#1SpringToolSuite(STS))
+    - [2 IntellJ IDEA](2IntellJIDEA)
+    - [3 访问 https://start.spring.io/](#3访问https://start.spring.io/)
 ## 查看示例程序说明
 
 最近在学习SpringBoot 2.0 学习的同时将自己的一些学习代码放入到github上，方便自己知识回顾的同时，又可以与大家一起分享我的代码共同学习。每个示例程序都保存在各自的分支中。在克隆项目后通过切换分支查阅每个示例程序的代码（前提是你本地已经安装了git）
 
 快速搭建SpringBoot2.0 示例程序对应的分支是： [lesson1_quickstart](https://github.com/zhuoqianmingyue/springbootexamples/tree/lesson1_quickstart) 
 
-## 三种方式快速搭建我们的SprignBoot2.0 项目
+## 三种方式快速搭建 SprignBoot2.0
 
 搭建SpringBoot 可以根据我们个人的习惯使用的IDEA 来进行SpringBoot 项目的快速搭建。这里我通过三种方式来介绍如何快速搭建我们的SpringBoot项目
 
-1 Spring Tool Suite (STS)
+### 1 Spring Tool Suite (STS)
 
 这个工具是Spring官方提供的插件 我们可以去官网进行下载。具体操作方式请 访问我之前写的一篇博客进行查看
 [Spring Tool Suite（STS））快速搭建SpringBoot](https://blog.csdn.net/ljk126wy/article/details/83587631)
 
-2 IntellJ IDEA
+### 2 IntellJ IDEA
 
 相信很多人在使用IntellJ IDEA 具体操作方式请 访问我之前写的一篇博客进行查看 [IntellJ IDEA 快速搭建SpringBoot](https://blog.csdn.net/ljk126wy/article/details/82722388)
 
-3 访问 https://start.spring.io/
+### 3 访问 https://start.spring.io/
 
 记得第一次学习的时候访问https://start.spring.io/ 是如下图所示的样子
 
