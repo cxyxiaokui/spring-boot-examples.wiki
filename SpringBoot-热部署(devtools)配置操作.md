@@ -52,8 +52,13 @@ SpringBoot 提供了热部署的功能，那啥是热部署类？SpringBoot官�
 上面2步设置操作完毕后就可以放心在IntellJ IDEA 上进行SpringBoot 项目的开发了，在也不用担心重启的问题啦。
 ### 2.3 devtools 常用配置介绍
 SpringBoot 默认为我们提供啦 devtools 相关的配置，我们也可以在配置文件定义个性化的配置。
+
 spring.devtools.restart.log-condition-evaluation-delta=false #禁用日志报告
+
 spring.devtools.restart.exclude=static/**,public/** #不需要修改触发重启的文件目录
+
 spring.devtools.restart.additional-exclude #默认配置下还需要在新增的排除目录
+
 spring.devtools.restart.additional-paths=#添加需要监视需改文件后重启的路径
+
 spring.devtools.restart.enabled=true #是否禁用重启
